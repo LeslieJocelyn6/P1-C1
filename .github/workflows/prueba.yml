@@ -1,0 +1,10 @@
+name: Prueba CI
+on: [push]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Decir Hola
+        run: echo "¡Hola Mundo! Estoy corriendo una prueba CI."
+      - name: Decir Adiós
+        run: echo "¡La prueba fue un éxito!"
